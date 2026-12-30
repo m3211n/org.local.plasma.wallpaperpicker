@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Optional custom icon for the Wallpaper Picker applet.
+
+    This is a *symbolic* icon: it uses only solid black shapes and the
+    "-symbolic" file name, so the icon theme (breeze) recolors it to
+    match the current light/dark theme automatically.
+
+    To use it, change "Icon" in metadata.json from
+    "preferences-desktop-wallpaper" to "wallpaper-picker". KIconLoader
+    will then find this file in contents/icons/ (it tries the plain
+    name first, then the "-symbolic" variant).
+
+    The default metadata icon is the theme's
+    preferences-desktop-wallpaper, which works out of the box; this file
+    is only here as an example of how to ship your own icon.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="24" height="24" viewBox="0 0 24 24">
+    <!-- Frame: a rounded rectangle ring (outer minus inner). -->
+    <path fill="#000000" fill-rule="evenodd" d="
+        M4 3 h16 a2 2 0 0 1 2 2 v14 a2 2 0 0 1 -2 2 h-16 a2 2 0 0 1 -2 -2 v-14 a2 2 0 0 1 2 -2 z
+        M4 6 v12 h16 v-12 h-16 z"/>
+    <!-- Sun -->
+    <circle cx="9" cy="10" r="2" fill="#000000"/>
+    <!-- Hills -->
+    <path fill="#000000" d="M5 17 l4.5 -5 3.5 3.5 L16 11 l4 6 v1 h-15 z"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.local.plasma.wallpaperpicker",
+        "Name": "Wallpaper Picker",
+        "Description": "Panel widget that previews the current wallpaper and opens a grid of wallpapers from a configurable folder",
+        "Icon": "preferences-desktop-wallpaper",
+        "License": "LGPL-2.0-or-later",
+        "Category": "Utilities",
+        "Authors": [
+            {
+                "Name": "deck",
+                "Email": ""
+            }
+        ]
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

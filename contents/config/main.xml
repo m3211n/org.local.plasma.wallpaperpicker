@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    KConfig schema for the Wallpaper Picker applet.
+
+    This declares the applet's settings (their types and default values).
+    Plasma uses it to:
+      * initialize each setting the first time the widget is added, and
+      * validate / type the values read from Plasmoid.configuration.
+
+    The settings UI itself lives in config.qml + ConfigGeneral.qml.
+    Add a new <entry> here and a matching control in ConfigGeneral.qml
+    to introduce a new setting.
+-->
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Directory that holds the wallpaper images. A leading "~" is
+         expanded to the user's home directory (see expandHome in
+         main.qml). Defaults to ~/Pictures, the usual KDE location;
+         change it in the widget settings. -->
+    <entry name="wallpaperDir" type="String">
+      <label>Directory containing the wallpaper images</label>
+      <default>~/Pictures</default>
+    </entry>
+
+    <!-- How often to change the wallpaper automatically, in minutes.
+         0 disables the auto-change entirely. -->
+    <entry name="changeIntervalMinutes" type="int">
+      <label>Automatic change interval in minutes (0 = disabled)</label>
+      <default>0</default>
+    </entry>
+
+    <!-- Pick the next wallpaper at random (true) or walk the folder in
+         alphabetical order (false). -->
+    <entry name="randomOrder" type="bool">
+      <label>Choose the next wallpaper at random</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>
