@@ -147,13 +147,6 @@ Item {
                     radius: Kirigami.Units.smallSpacing
                     clip: true
                     color: Kirigami.Theme.backgroundColor
-                    border.width: tile.isCurrent ? 2 : 1
-                    border.color: tile.isCurrent
-                        // Kirigami 6 property names: `highlightColor` (not
-                        // `highlight`) and `disabledTextColor` (not
-                        // `faintText`, which is Kirigami 5).
-                        ? Kirigami.Theme.highlightColor
-                        : Kirigami.Theme.disabledTextColor
 
                     // Hover feedback: a plain binding plus a Behavior is
                     // all this needs — no State/PropertyChanges machinery

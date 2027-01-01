@@ -525,8 +525,6 @@ PlasmoidItem {
 
             radius: 4
             clip: true
-            border.width: 1
-            border.color: Kirigami.Theme.disabledTextColor
             color: "transparent"
 
             Image {
@@ -542,6 +540,19 @@ PlasmoidItem {
 
                 // Only draw once actually loaded.
                 visible: status === Image.Ready
+            }
+
+            // Rounded border overlay: a Rectangle's own border is painted
+            // underneath its children, so the image would cover it — the
+            // border has to live in a transparent rectangle placed AFTER
+            // the image. Kept deliberately subtle: 1px in a faded
+            // (35% alpha) version of the theme's muted text color.
+            Rectangle {
+                anchors.fill: parent
+                radius: parent.radius
+                color: "transparent"
+                border.width: 1
+                border.color: Qt.alpha(Kirigami.Theme.disabledTextColor, 0.35)
             }
         }
 
