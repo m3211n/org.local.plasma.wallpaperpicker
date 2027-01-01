@@ -5,6 +5,7 @@
         "Name": "Wallpaper Picker",
         "Description": "Panel widget that previews the current wallpaper and opens a grid of wallpapers from a configurable folder",
         "Icon": "preferences-desktop-wallpaper",
+        "Version": "1.1",
         "License": "GPL-2.0",
         "Category": "Utilities",
         "Authors": [
